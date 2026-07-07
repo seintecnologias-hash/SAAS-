@@ -1,0 +1,32 @@
+{
+  "_instruccion": "ARCHIVO PLANTILLA — Copiar cada sección a su propio archivo JSON cuando se tengan los datos. Seguir el mismo formato que cameras-analog.json: sku, brand, model, short_name, client_name, features, feature_labels, tier_assignment, cost_mxn, price_mxn, tvc_sku, is_active.",
+
+  "electric_fence": {
+    "_archivo_destino": "electric-fence.json",
+    "_pendiente": true,
+    "_datos_necesarios": ["modelos", "energizadores", "cables de cerca", "accesorios (aisladores, tensores, postes)"],
+    "products": []
+  },
+
+  "intercoms": {
+    "_archivo_destino": "intercoms.json",
+    "_pendiente": true,
+    "_datos_necesarios": ["modelos VTO (exterior)", "modelos VTH (interior)", "switches PoE para VTO", "módulos de extensión"],
+    "_nota": "Incluir campo poe_required y compatible_vth/vto para validar compatibilidad en el cotizador.",
+    "products": []
+  },
+
+  "access_control": {
+    "_archivo_destino": "access-control.json",
+    "_pendiente": true,
+    "_datos_necesarios": ["lectoras de huella/tarjeta/facial", "controladoras", "cerraduras eléctricas", "botones de salida", "fuentes de respaldo"],
+    "products": []
+  },
+
+  "alarms": {
+    "_archivo_destino": "alarms.json",
+    "_pendiente": true,
+    "_datos_necesarios": ["paneles Dahua AirShield", "sensores PIR", "contactos magnéticos", "sirenas", "teclados", "comunicadores"],
+    "products": []
+  }
+}

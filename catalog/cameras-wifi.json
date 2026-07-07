@@ -1,0 +1,144 @@
+{
+  "category": "cameras_wifi",
+  "last_updated": "2026-07-06",
+  "notes": "Cámaras WiFi e IMOU. Ideales para residencial sin cableado de red. No requieren NVR — graban en MicroSD o nube IMOU.",
+  "products": [
+    {
+      "sku": "IMO-K2MN-RANGER-MINI",
+      "brand": "IMOU",
+      "model": "IPC-K2MN-3H1WE-imou",
+      "short_name": "IMOU Ranger Mini 3MP",
+      "client_name": "Cámara WiFi inteligente para interiores — seguimiento automático y sirena",
+      "type": "domo_motorizado",
+      "resolution_mp": 3,
+      "resolution_label": "3MP HD+",
+      "int_ext": "int",
+      "features": ["wifi", "autotracking", "audio_bidirectional", "siren", "micro_sd"],
+      "feature_labels": {
+        "wifi": "Conexión WiFi — sin cables de red",
+        "autotracking": "Seguimiento automático — la cámara sigue a las personas",
+        "audio_bidirectional": "Hable y escuche desde su celular",
+        "siren": "Sirena integrada para ahuyentar intrusos"
+      },
+      "tier_assignment": ["basica"],
+      "cost_mxn": 345.10,
+      "price_mxn": 535,
+      "tvc_sku": "IMO0060001",
+      "is_active": true
+    },
+    {
+      "sku": "IMO-K7CN-CRUISER-SE-PLUS",
+      "brand": "IMOU",
+      "model": "IPC-K7CN-3H1WE",
+      "short_name": "IMOU Cruiser SE+ 3MP",
+      "client_name": "Cámara WiFi giratoria para exteriores con color 24/7 y sirena",
+      "type": "pt",
+      "resolution_mp": 3,
+      "resolution_label": "3MP HD+",
+      "int_ext": "ext",
+      "features": ["wifi", "pt", "full_color", "audio_bidirectional", "siren_110db", "autotracking", "micro_sd", "ip66"],
+      "feature_labels": {
+        "pt": "Giratoria — contrólela desde su celular",
+        "full_color": "Color 24/7 — nunca blanco y negro",
+        "siren_110db": "Sirena de 110 dB para ahuyentar intrusos"
+      },
+      "tier_assignment": ["avanzada"],
+      "cost_mxn": 598.16,
+      "price_mxn": 928,
+      "tvc_sku": "DHT0150053",
+      "is_active": true
+    },
+    {
+      "sku": "IMO-K7FN-CRUISER-SC",
+      "brand": "IMOU",
+      "model": "IPC-K7FN-3H0WE",
+      "short_name": "IMOU Cruiser SC 3MP",
+      "client_name": "Cámara WiFi giratoria con disuasión activa, color 24/7 y sirena",
+      "type": "pt",
+      "resolution_mp": 3,
+      "resolution_label": "3MP HD+",
+      "int_ext": "ext",
+      "features": ["wifi", "pt", "full_color", "active_deterrence", "audio_bidirectional", "siren_110db", "autotracking", "micro_sd", "ip66"],
+      "feature_labels": {
+        "active_deterrence": "Disuasión activa: luces rojo/azul + sirena 110dB",
+        "full_color": "Color 24/7",
+        "autotracking": "Seguimiento automático de personas"
+      },
+      "tier_assignment": ["avanzada", "premium"],
+      "cost_mxn": 631.00,
+      "price_mxn": 979,
+      "tvc_sku": "IMO0150001",
+      "is_active": true
+    },
+    {
+      "sku": "IMO-U7LN-TITAN-PRO",
+      "brand": "IMOU",
+      "model": "IPC-U7LN-6V0NE",
+      "short_name": "IMOU Titan Pro 6MP",
+      "client_name": "Cámara WiFi premium 6MP con doble banda, sirena de 125dB y disuasión activa",
+      "type": "pt",
+      "resolution_mp": 6,
+      "resolution_label": "6MP Ultra HD",
+      "int_ext": "ext",
+      "features": ["wifi_dual_band", "aurora", "active_deterrence", "audio_bidirectional", "siren_125db", "micro_sd_512gb", "ip66"],
+      "feature_labels": {
+        "wifi_dual_band": "WiFi doble banda 2.4/5GHz — conexión más estable y rápida",
+        "siren_125db": "Sirena de 125 dB — la más potente de la línea",
+        "active_deterrence": "Luces rojo/azul de advertencia",
+        "aurora": "Tecnología Aurora para imagen superior de noche"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1055.29,
+      "price_mxn": 1636,
+      "tvc_sku": "IMO0150019",
+      "is_active": true
+    },
+    {
+      "sku": "IMO-K9EN-CELL-PT-4G-SOLAR",
+      "brand": "IMOU",
+      "model": "KIT/IPC-K9EN-3T0TE-AM/FSP12-TYPEC",
+      "short_name": "IMOU Cell PT 4G + Panel Solar",
+      "client_name": "Cámara 4G con panel solar — funciona SIN electricidad y SIN WiFi",
+      "type": "pt",
+      "resolution_mp": 3,
+      "resolution_label": "3MP HD+",
+      "int_ext": "ext",
+      "features": ["4g", "solar_panel", "pir_sensor", "audio_bidirectional", "micro_sd"],
+      "feature_labels": {
+        "4g": "Conexión 4G celular — funciona donde no hay WiFi ni internet",
+        "solar_panel": "Panel solar incluido — funciona sin electricidad",
+        "pir_sensor": "Sensor PIR — solo detecta cuerpos reales"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1683.52,
+      "price_mxn": 2610,
+      "tvc_sku": "IMO0060006",
+      "notes": "Ideal para ranchos, terrenos, obras en construcción, o ubicaciones sin infraestructura",
+      "is_active": true
+    },
+    {
+      "sku": "IMO-B7ED-AOV-PT-5MP",
+      "brand": "IMOU",
+      "model": "IPC-B7ED-5M0TEA-AM/FSP14",
+      "short_name": "IMOU AOV PT 5MP 4G+WiFi + Solar",
+      "client_name": "Cámara 4G+WiFi con panel solar y grabación continua 365 días — lo último en autonomía",
+      "type": "pt",
+      "resolution_mp": 5,
+      "resolution_label": "5MP Super HD",
+      "int_ext": "ext",
+      "features": ["4g_wifi", "solar_panel", "aov_365", "human_vehicle_detection", "micro_sd_512gb"],
+      "feature_labels": {
+        "4g_wifi": "Dual: 4G celular + WiFi — siempre conectada",
+        "solar_panel": "Panel solar — autonomía total sin electricidad",
+        "aov_365": "AOV (Always-On Video) — grabación continua 365 días sin importar la batería",
+        "human_vehicle_detection": "Detección inteligente de personas y vehículos"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1969.83,
+      "price_mxn": 3054,
+      "tvc_sku": "IMO0150020",
+      "notes": "Tope de línea para ubicaciones remotas. Batería de alta duración + solar.",
+      "is_active": true
+    }
+  ]
+}

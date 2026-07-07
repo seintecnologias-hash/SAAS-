@@ -1,0 +1,164 @@
+{
+  "category": "conduit",
+  "last_updated": "2026-07-06",
+  "notes": "Canaleta, tubería y accesorios de canalización. Precios son precio de venta final (ya incluyen margen). El cotizador calcula cantidades desde el árbol de nodos; este catálogo provee los SKUs y precios unitarios.",
+  "products": [
+    {
+      "sku": "CANAL-1-3-CABLES",
+      "short_name": "Canaleta hasta 3 cables",
+      "type": "canaleta",
+      "unit": "m",
+      "max_cables": 3,
+      "notes": "Uso interior o exterior protegido. Para 1-3 cables de red.",
+      "price_mxn": 35,
+      "is_active": true
+    },
+    {
+      "sku": "CANAL-4-PLUS-CABLES",
+      "short_name": "Canaleta 4+ cables",
+      "type": "canaleta",
+      "unit": "m",
+      "max_cables": null,
+      "notes": "Canaleta ancha para tramos troncales con 4 o más cables.",
+      "price_mxn": 120,
+      "is_active": true
+    },
+    {
+      "sku": "TUBE-34-STD",
+      "short_name": "Tubería Conduit 3/4\"",
+      "type": "conduit_rigid",
+      "size": "3/4",
+      "unit": "m",
+      "price_mxn": 140,
+      "is_active": true
+    },
+    {
+      "sku": "TUBE-1-STD",
+      "short_name": "Tubería Conduit 1\"",
+      "type": "conduit_rigid",
+      "size": "1",
+      "unit": "m",
+      "price_mxn": 220,
+      "is_active": true
+    },
+    {
+      "sku": "TUBE-34-LT",
+      "short_name": "Tubería Liquidtight 3/4\"",
+      "type": "conduit_liquidtight",
+      "size": "3/4",
+      "unit": "m",
+      "notes": "Para tramos finales en exterior o zonas húmedas con movimiento.",
+      "price_mxn": 65,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-34-STD",
+      "short_name": "Conector Conduit 3/4\"",
+      "type": "connector_conduit",
+      "size": "3/4",
+      "unit": "pza",
+      "price_mxn": 18,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-1-STD",
+      "short_name": "Conector Conduit 1\"",
+      "type": "connector_conduit",
+      "size": "1",
+      "unit": "pza",
+      "price_mxn": 20,
+      "is_active": true
+    },
+    {
+      "sku": "COUP-34-STD",
+      "short_name": "Cople Conduit 3/4\"",
+      "type": "coupling_conduit",
+      "size": "3/4",
+      "unit": "pza",
+      "price_mxn": 18,
+      "is_active": true
+    },
+    {
+      "sku": "COUP-1-STD",
+      "short_name": "Cople Conduit 1\"",
+      "type": "coupling_conduit",
+      "size": "1",
+      "unit": "pza",
+      "price_mxn": 20,
+      "is_active": true
+    },
+    {
+      "sku": "COND-34",
+      "short_name": "Condulet 3/4\"",
+      "type": "condulet",
+      "size": "3/4",
+      "unit": "pza",
+      "notes": "Para cambios de dirección en tubería rígida.",
+      "price_mxn": 90,
+      "is_active": true
+    },
+    {
+      "sku": "COND-1",
+      "short_name": "Condulet 1\"",
+      "type": "condulet",
+      "size": "1",
+      "unit": "pza",
+      "price_mxn": 120,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-34-EXT",
+      "short_name": "Conector Intemperie 3/4\"",
+      "type": "connector_weatherproof",
+      "size": "3/4",
+      "unit": "pza",
+      "price_mxn": 21,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-1-EXT",
+      "short_name": "Conector Intemperie 1\"",
+      "type": "connector_weatherproof",
+      "size": "1",
+      "unit": "pza",
+      "price_mxn": 36.40,
+      "is_active": true
+    },
+    {
+      "sku": "COUP-34-EXT",
+      "short_name": "Cople Intemperie 3/4\"",
+      "type": "coupling_weatherproof",
+      "size": "3/4",
+      "unit": "pza",
+      "price_mxn": 21,
+      "is_active": true
+    },
+    {
+      "sku": "COUP-1-EXT",
+      "short_name": "Cople Intemperie 1\"",
+      "type": "coupling_weatherproof",
+      "size": "1",
+      "unit": "pza",
+      "price_mxn": 36.40,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-34-LT",
+      "short_name": "Conector Liquidtight 3/4\"",
+      "type": "connector_liquidtight",
+      "size": "3/4",
+      "unit": "pza",
+      "price_mxn": 40,
+      "is_active": true
+    },
+    {
+      "sku": "CONN-12-LT",
+      "short_name": "Conector Liquidtight 1/2\"",
+      "type": "connector_liquidtight",
+      "size": "1/2",
+      "unit": "pza",
+      "price_mxn": 65,
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "category": "cameras_specialty",
+  "last_updated": "2026-07-06",
+  "notes": "Cámaras especializadas: ocultas/pinhole, fisheye 360°, esquineras, térmicas, stereo 3D, detección de incendio, solares 4G. Cada tipo tiene un caso de uso muy específico — el cotizador debe sugerirlas solo cuando el contexto lo requiera.",
+  "products": [
+    {
+      "sku": "DAH-HUM3200A",
+      "brand": "Dahua",
+      "model": "HAC-HUM3200A",
+      "short_name": "Cámara Oculta en Sensor de Movimiento 2MP",
+      "client_name": "Cámara invisible — disfrazada como sensor de movimiento",
+      "type": "oculta",
+      "connection": "HDCVI",
+      "resolution_mp": 2,
+      "features": ["covert", "super_adapt", "ir_10m", "dwdr"],
+      "feature_labels": {
+        "covert": "Totalmente invisible — nadie sabe que está grabando"
+      },
+      "use_cases": ["punto_de_venta", "caja_registradora", "recepcion", "covert_monitoring"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 430.16,
+      "price_mxn": 667,
+      "tvc_sku": "DHT0310017",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-HUM3201B-P",
+      "brand": "Dahua",
+      "model": "HAC-HUM3201B-P",
+      "short_name": "Pinhole HDCVI 2MP",
+      "client_name": "Cámara pinhole discreta — captura sin ser detectada",
+      "type": "pinhole",
+      "connection": "HDCVI",
+      "resolution_mp": 2,
+      "features": ["pinhole", "starlight", "wdr", "hlc", "audio_in"],
+      "feature_labels": {
+        "pinhole": "Lente de solo 2.8mm — se oculta en cualquier hueco pequeño",
+        "starlight": "Sensor Starlight para poca luz"
+      },
+      "use_cases": ["cajero_automatico", "punto_de_venta", "acceso_restringido"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 665.83,
+      "price_mxn": 1033,
+      "tvc_sku": "DHT0310001",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-HUM4231S-L4",
+      "brand": "Dahua",
+      "model": "IPC-HUM4231S-L4",
+      "short_name": "Pinhole IP 2MP",
+      "client_name": "Cámara pinhole IP con micrófono y video analíticos",
+      "type": "pinhole",
+      "connection": "IP",
+      "resolution_mp": 2,
+      "features": ["pinhole", "poe", "audio", "wdr_120", "ivs"],
+      "feature_labels": {
+        "audio": "Micrófono integrado",
+        "ivs": "Video analíticos integrados (cruce de línea, intrusión)",
+        "wdr_120": "WDR Real 120dB"
+      },
+      "use_cases": ["cajero_automatico", "joyeria", "alta_seguridad"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1449.85,
+      "price_mxn": 2248,
+      "tvc_sku": "DHT0110009",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-HUM4431S1-L4",
+      "brand": "Dahua",
+      "model": "IPC-HUM4431S1-L4",
+      "short_name": "Pinhole IP 4MP Starlight",
+      "client_name": "Cámara pinhole IP 4MP con Starlight — máxima discreción y resolución",
+      "type": "pinhole",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["pinhole", "poe", "starlight", "wdr", "audio", "micro_sd"],
+      "feature_labels": {
+        "starlight": "Sensor Starlight para excelente imagen con poca luz",
+        "audio": "Micrófono integrado"
+      },
+      "use_cases": ["cajero_automatico", "joyeria", "alta_seguridad", "forense"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1919.42,
+      "price_mxn": 2976,
+      "tvc_sku": "DHT0110011",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-EW2501N",
+      "brand": "Dahua",
+      "model": "DH-HAC-EW2501N",
+      "short_name": "Fisheye HDCVI 5MP 360°",
+      "client_name": "Cámara ojo de pez — ve todo el cuarto en 360° desde el techo",
+      "type": "fisheye",
+      "connection": "HDCVI",
+      "resolution_mp": 5,
+      "features": ["fisheye_360", "wdr_120", "audio", "starlight", "3d_nr"],
+      "feature_labels": {
+        "fisheye_360": "Vista completa de 360° — cero puntos ciegos en todo el cuarto",
+        "wdr_120": "WDR Real 120dB",
+        "audio": "Micrófono integrado"
+      },
+      "use_cases": ["tienda_retail", "oficina", "recepcion", "sala_juntas"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1511.47,
+      "price_mxn": 2343,
+      "tvc_sku": "DHT0300037",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-EBW5641P-AS",
+      "brand": "Dahua",
+      "model": "IPC-EBW5641P-AS",
+      "short_name": "Fisheye IP 6MP WizMind",
+      "client_name": "Cámara IP 360° con IA empresarial — mapa de calor, conteo de personas y análisis avanzado",
+      "type": "fisheye",
+      "connection": "IP",
+      "resolution_mp": 6,
+      "features": ["fisheye_360", "wizmind", "heatmap", "people_counting", "perimeter", "deep_learning", "audio_bidirectional", "alarm_io", "ik10", "micro_sd_1tb", "poe"],
+      "feature_labels": {
+        "fisheye_360": "Vista de 360° sin punto ciego",
+        "heatmap": "Mapa de calor — vea dónde se concentra la gente en su negocio",
+        "people_counting": "Conteo de personas — mida la afluencia de su negocio",
+        "deep_learning": "Deep Learning — IA de última generación"
+      },
+      "use_cases": ["retail", "centro_comercial", "banco", "museo", "gobierno"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 2703.10,
+      "price_mxn": 4190,
+      "tvc_sku": "DHT0080013",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-HCBW8442",
+      "brand": "Dahua",
+      "model": "IPC-HCBW8442",
+      "short_name": "Esquinera IP 4MP 135°",
+      "client_name": "Cámara de esquina — cubre dos pasillos o dos lados de un pasillo con una sola cámara",
+      "type": "corner_mount",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["corner_mount_135", "perimeter", "people_counting", "heatmap", "ik10_plus", "poe", "alarm_io", "audio", "ip67"],
+      "feature_labels": {
+        "corner_mount_135": "Montaje en esquina — cubre 135° sin distorsión",
+        "people_counting": "Conteo de personas",
+        "heatmap": "Mapa de calor",
+        "ik10_plus": "Blindaje IK10+ (50 Joules) — ultra resistente"
+      },
+      "use_cases": ["pasillo", "esquina_de_edificio", "tienda", "banco", "hospital"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 18035.11,
+      "price_mxn": 27955,
+      "tvc_sku": "DHT0040072",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-HY-SAV849HA-E",
+      "brand": "Dahua WisualArm",
+      "model": "DHI-HY-SAV849HA-E",
+      "short_name": "WisualArm Detección de Incendio 5MP",
+      "client_name": "Cámara con IA para detección de incendio — alerta ANTES de que el fuego se propague",
+      "type": "fire_detection",
+      "connection": "IP",
+      "resolution_mp": 5,
+      "features": ["fire_detection", "smoke_detection", "buzzer_85db", "wdr_real", "alarm_io", "audio_bidirectional", "poe", "micro_sd", "ir_20m"],
+      "feature_labels": {
+        "fire_detection": "Detección de fuego con IA — identifica llamas en segundos",
+        "smoke_detection": "Detector fotoeléctrico de humo integrado",
+        "buzzer_85db": "Alarma sonora de 85dB integrada",
+        "alarm_io": "Salidas de alarma para activar sistema contra incendios"
+      },
+      "use_cases": ["bodega", "cocina_industrial", "nave_industrial", "almacen", "cuarto_electrico"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1396.18,
+      "price_mxn": 2165,
+      "tvc_sku": "DHT1440016",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-TPC-BF1241-B7F8",
+      "brand": "Dahua",
+      "model": "DHI-TPC-BF1241-B7F8-DW-S8",
+      "short_name": "Térmica 4MP Detección Incendio/Humo",
+      "client_name": "Cámara térmica con IA — detecta fuego, humo y personas a través de la oscuridad total",
+      "type": "thermal",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["thermal", "fire_detection", "smoke_detection", "human_vehicle_classification", "dual_image_fusion", "poe", "ip67"],
+      "feature_labels": {
+        "thermal": "Imagen térmica — ve calor donde el ojo no puede ver",
+        "fire_detection": "Detección de incendio con IA",
+        "dual_image_fusion": "Fusión de imagen dual: térmica + óptica en una sola vista",
+        "temp_range": "Rango de medición: -20°C a +550°C"
+      },
+      "temperature_range": "-20 to 550°C",
+      "use_cases": ["perimetro_nocturno", "deteccion_incendio", "proceso_industrial", "subestacion_electrica"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 7051.08,
+      "price_mxn": 10930,
+      "tvc_sku": "DHT0030182",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-HDW8441X-BV-3D",
+      "brand": "Dahua",
+      "model": "IPC-HDW8441X-BV-3D",
+      "short_name": "Stereo 3D Análisis de Comportamiento 4MP",
+      "client_name": "Cámara 3D con IA que detecta violencia, caídas y comportamiento anormal",
+      "type": "stereo_3d",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["stereo_3d", "violence_detection", "fall_detection", "abnormal_gathering", "loitering", "poe", "ik10", "ip67", "alarm_io", "audio_bidirectional", "micro_sd"],
+      "feature_labels": {
+        "violence_detection": "Detecta peleas y comportamiento violento",
+        "fall_detection": "Alerta inmediata si alguien cae (ideal para adultos mayores o zonas de riesgo)",
+        "abnormal_gathering": "Alerta si se junta un número anormal de personas",
+        "stereo_3d": "Visión estereoscópica 3D — percibe profundidad y distancia real"
+      },
+      "use_cases": ["hospital", "asilo", "centro_detencion", "estadio", "metro", "alta_seguridad"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 11639.15,
+      "price_mxn": 18041,
+      "tvc_sku": "DHT0130003",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-PTS2649C-4GB20",
+      "brand": "Dahua",
+      "model": "DH-IPC-PTS2649C-3E3Z-4GB20",
+      "short_name": "PT Solar 4G WizColor Dual 3+3MP",
+      "client_name": "Cámara solar 4G con dos lentes, disuasión activa y grabación continua — autonomía total",
+      "type": "solar_4g",
+      "connection": "IP_4G",
+      "resolution_mp": 3,
+      "resolution_label": "Dual 3+3MP",
+      "features": ["4g", "solar", "aov", "wizcolor", "dual_lens", "smd_3", "active_deterrence", "audio_bidirectional", "autotracking", "micro_sd", "ip66"],
+      "feature_labels": {
+        "4g": "Conexión 4G — funciona sin WiFi ni internet fijo",
+        "solar": "Panel solar integrado — sin electricidad",
+        "aov": "Always-On Video — grabación continua",
+        "active_deterrence": "Disuasión activa con luces y sonido"
+      },
+      "use_cases": ["rancho", "terreno_baldio", "obra_construccion", "pozo_agua", "granja", "campo_solar"],
+      "tier_assignment": ["premium"],
+      "cost_mxn": 5970.75,
+      "price_mxn": 9255,
+      "tvc_sku": "DHT0060135",
+      "is_active": true
+    }
+  ]
+}

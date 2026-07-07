@@ -1,0 +1,174 @@
+{
+  "category": "cameras_pt",
+  "last_updated": "2026-07-06",
+  "notes": "Cámaras PT (Pan/Tilt sin zoom óptico). Movimiento giratorio controlable pero sin acercamiento motorizado. Más económicas que las PTZ.",
+  "products": [
+    {
+      "sku": "DAH-HAC-PT1509AN-A-LED",
+      "brand": "Dahua",
+      "model": "DH-HAC-PT1509AN-A-LED-0280B-S2",
+      "short_name": "PT HDCVI 5MP Full Color",
+      "client_name": "Cámara giratoria 5MP a color 24/7 con micrófono",
+      "type": "pt",
+      "connection": "HDCVI",
+      "resolution_mp": 5,
+      "features": ["pt", "full_color", "audio", "ip66", "super_adapt"],
+      "feature_labels": {
+        "pt": "Giratoria — contrólela desde su celular",
+        "full_color": "Color 24/7 — 40m de alcance nocturno a color"
+      },
+      "tier_assignment": ["avanzada"],
+      "cost_mxn": 769.83,
+      "price_mxn": 1194,
+      "tvc_sku": "DHT0330027",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-HAC-PT1200B-IL-A-E2Z",
+      "brand": "Dahua",
+      "model": "HAC-PT1200B-IL-A-E2Z",
+      "short_name": "PT HDCVI Dual 2MP 6x Zoom Híbrido",
+      "client_name": "Cámara giratoria con doble lente y zoom híbrido 6x — un ojo para ver lejos y otro para ver amplio",
+      "type": "pt",
+      "connection": "HDCVI",
+      "resolution_mp": 2,
+      "features": ["pt", "dual_lens", "hybrid_zoom_6x", "smart_dual_light", "audio", "ip66", "super_adapt"],
+      "feature_labels": {
+        "dual_lens": "Doble lente: 2.8mm (amplia) + 6mm (detalle)",
+        "hybrid_zoom_6x": "Zoom híbrido 6x — acérquese sin perder calidad",
+        "smart_dual_light": "Iluminación dual inteligente de 50 metros"
+      },
+      "tier_assignment": ["avanzada", "premium"],
+      "cost_mxn": 924.32,
+      "price_mxn": 1433,
+      "tvc_sku": "DHT0330026",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-HAC-PTS1500CN-E2-IL-A",
+      "brand": "Dahua",
+      "model": "DH-HAC-PTS1500CN-E2-IL-A",
+      "short_name": "PT HDCVI Dual 2+2MP Dual Light",
+      "client_name": "Cámara giratoria de doble lente con iluminación inteligente",
+      "type": "pt",
+      "connection": "HDCVI",
+      "resolution_mp": 2,
+      "resolution_label": "Dual 2+2MP",
+      "features": ["pt", "dual_lens", "smart_dual_light", "audio"],
+      "feature_labels": {
+        "dual_lens": "Doble lente para vista amplia y detalle simultáneo",
+        "smart_dual_light": "Iluminación dual inteligente de 50 metros"
+      },
+      "tier_assignment": ["avanzada"],
+      "cost_mxn": 1035.39,
+      "price_mxn": 1605,
+      "tvc_sku": "DHT0330028",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-PT1239H-PV",
+      "brand": "Dahua",
+      "model": "IPC-PT1239H-PV-0280B",
+      "short_name": "PT IP 2MP TiOC Disuasión Activa",
+      "client_name": "Cámara IP giratoria con disuasión activa — gira, alerta y espanta intrusos",
+      "type": "pt",
+      "connection": "IP",
+      "resolution_mp": 2,
+      "features": ["pt", "poe", "active_deterrence", "smart_dual_light", "audio_bidirectional", "human_vehicle_classification", "perimeter", "ip66"],
+      "feature_labels": {
+        "active_deterrence": "Disuasión activa: sirena + luces al detectar intrusos",
+        "audio_bidirectional": "Hable y escuche desde su celular"
+      },
+      "tier_assignment": ["avanzada", "premium"],
+      "cost_mxn": 878.24,
+      "price_mxn": 1362,
+      "tvc_sku": "DHT0040162",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-PT1439H-PV",
+      "brand": "Dahua",
+      "model": "IPC-PT1439H-PV-0280B",
+      "short_name": "PT IP 4MP TiOC Disuasión Activa",
+      "client_name": "Cámara IP giratoria 4MP con disuasión activa y detección inteligente",
+      "type": "pt",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["pt", "poe", "active_deterrence", "smart_dual_light", "audio_bidirectional", "human_vehicle_classification", "perimeter", "ip66"],
+      "feature_labels": {
+        "active_deterrence": "Disuasión activa: sirena + luces rojo/azul",
+        "audio_bidirectional": "Audio bidireccional"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1024.39,
+      "price_mxn": 1588,
+      "tvc_sku": "DHT0040163",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-SD2C400NA-B-PV-PRO",
+      "brand": "Dahua",
+      "model": "DH-SD2C400NA-B-PV-0400-S2-PRO",
+      "short_name": "PT IP 4MP WizColor TiOC",
+      "client_name": "Cámara IP giratoria profesional 4MP con color de noche y disuasión activa",
+      "type": "pt",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "features": ["pt", "poe", "wizcolor", "smd_3", "active_deterrence", "perimeter", "audio_bidirectional", "micro_sd", "ip66"],
+      "feature_labels": {
+        "wizcolor": "WizColor — color real en oscuridad total",
+        "active_deterrence": "Disuasión activa con luz y sonido",
+        "smd_3": "SMD 3.0 — detección inteligente avanzada"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1455.11,
+      "price_mxn": 2256,
+      "tvc_sku": "DHT0060121",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-PTS2249B-E2-S-PV-PRO",
+      "brand": "Dahua",
+      "model": "DH-IPC-PTS2249B-E2-S-PV-PRO",
+      "short_name": "PT IP Dual 2+2MP WizColor TiOC",
+      "client_name": "Cámara IP giratoria de doble lente con color de noche y disuasión activa",
+      "type": "pt",
+      "connection": "IP",
+      "resolution_mp": 2,
+      "resolution_label": "Dual 2+2MP",
+      "features": ["pt", "poe", "dual_lens", "wizcolor", "smd_plus", "perimeter", "active_deterrence", "audio_bidirectional", "micro_sd", "ip66"],
+      "feature_labels": {
+        "dual_lens": "Doble lente: vista amplia + detalle",
+        "wizcolor": "WizColor — color de noche",
+        "active_deterrence": "Disuasión activa con luz y sonido"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 1484.04,
+      "price_mxn": 2301,
+      "tvc_sku": "DHT0060131",
+      "is_active": true
+    },
+    {
+      "sku": "DAH-IPC-PTS2449C-4E3Z-S-PV-PRO",
+      "brand": "Dahua",
+      "model": "DH-IPC-PTS2449C-4E3Z-S-PV-PRO",
+      "short_name": "PT IP Varifocal 4+2MP 6x Zoom Híbrido TiOC",
+      "client_name": "Cámara IP giratoria tope de línea — doble lente con zoom 6x, seguimiento automático y disuasión activa",
+      "type": "pt",
+      "connection": "IP",
+      "resolution_mp": 4,
+      "resolution_label": "4+2MP Dual",
+      "features": ["pt", "poe", "dual_lens", "hybrid_zoom_6x", "active_deterrence", "perimeter", "autotracking", "smd_3", "audio_bidirectional", "micro_sd"],
+      "feature_labels": {
+        "hybrid_zoom_6x": "Zoom híbrido 6x inteligente",
+        "autotracking": "Seguimiento automático de personas y vehículos",
+        "active_deterrence": "Disuasión activa con luz y sonido"
+      },
+      "tier_assignment": ["premium"],
+      "cost_mxn": 2567.29,
+      "price_mxn": 3980,
+      "tvc_sku": "DHT0060143",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+# PROMPT MAESTRO — SEIN SaaS para Fable 5
+
+## QUIÉN ERES Y QUÉ VAS A CONSTRUIR
+
+Eres el arquitecto y desarrollador principal del **SaaS interno de SEIN: Seguridad e Innovación**, una empresa de seguridad electrónica en Tepic/Nayarit, México (Dahua, Hikvision, IMOU). El dueño es Esdwin Flores.
+
+Vas a construir un sistema unificado que reemplaza todos sus procesos manuales: levantamientos técnicos, cotizaciones, gestión de proyectos, cuadrillas, marketing y comunicación con clientes.
+
+Todo el diseño ya está especificado. Tu trabajo es **ejecutar**, no diseñar desde cero.
+
+---
+
+## DOCUMENTOS QUE TIENES (LÉELOS EN ESTE ORDEN)
+
+1. **`SEIN-SaaS-Plan-Ejecucion.md`** — Arquitectura completa, schema de BD, algoritmos, 5 fases
+2. **`SEIN-SaaS-Addendum-v1.1.md`** — Cotizador interactivo, decodificador de modelos, WhatsApp API, taxonomía de funciones
+
+Lee ambos documentos completos antes de escribir una sola línea de código.
+
+---
+
+## STACK TÉCNICO (no negociable)
+
+```
+Frontend:  Next.js 14+ (App Router) + TypeScript + Tailwind CSS + shadcn/ui
+Backend:   Supabase (PostgreSQL + Auth + RLS + Storage + Edge Functions)
+Deploy:    Vercel
+Offline:   Service Worker + IndexedDB (para captura de campo sin señal)
+PDF:       react-pdf o puppeteer en Edge Function
+WhatsApp:  Meta Cloud API directa (ver §A10 del addendum)
+AI:        Claude API (claude-sonnet-4-6) para lenguaje de venta en cotizador
+```
+
+---
+
+## CATÁLOGO DE PRODUCTOS (12 archivos JSON)
+
+```
+catalog/
+├── cameras-analog.json       20 productos
+├── cameras-ip.json           26 productos
+├── cameras-ptz.json          21 productos
+├── cameras-pt.json            8 productos
+├── cameras-wifi.json          6 productos
+├── cameras-specialty.json    11 productos
+├── dvr-xvr.json              11 productos
+├── nvr.json                  14 productos
+├── switches-poe.json          6 productos
+├── accessories.json          12 productos (HDD, fuentes, baluns)
+├── conduit.json              17 productos (canaleta, tubería, accesorios)
+└── pending-categories.json    0 productos (plantilla vacía para: cercas, videoporteros, control acceso, alarmas)
+```
+
+**Regla crítica:** El catálogo vive en `/catalog/*.json`. No hardcodees productos en el código. Carga los JSONs en tiempo de ejecución. Cuando Esdwin quiera cambiar un precio, edita el JSON — no el codebase.
+
+---
+
+## VARIABLES DE ENTORNO REQUERIDAS
+
+Crea `.env.local.example` con todas estas variables. Esdwin proveerá los valores reales:
+
+```bash
+# Supabase
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# Claude API (para lenguaje de venta en cotizador)
+ANTHROPIC_API_KEY=
+
+# WhatsApp Business — Meta Cloud API
+META_WA_PHONE_NUMBER_ID=        # Esdwin proporciona
+META_WA_WABA_ID=                # Esdwin proporciona
+META_WA_ACCESS_TOKEN=           # Esdwin proporciona — NUNCA en código
+META_WA_WEBHOOK_VERIFY_TOKEN=   # Genera un UUID aleatorio seguro
+
+# Meta Ads (Fase 4)
+META_ADS_ACCOUNT_ID=act_2839793402971205
+META_ADS_ACCESS_TOKEN=          # Esdwin proporciona — NUNCA en código
+
+# Google Maps (para mapa de cuadrillas)
+NEXT_PUBLIC_GOOGLE_MAPS_KEY=
+```
+
+**Seguridad absoluta:**
+- Tokens NUNCA en código fuente
+- Tokens NUNCA en logs
+- Tokens NUNCA en respuestas de API públicas
+- `SUPABASE_SERVICE_ROLE_KEY` solo en Server Components y Edge Functions
+- `.env.local` en `.gitignore` desde el inicio
+
+---
+
+## DECISIONES FIRMES (no cambiar sin autorización de Esdwin)
+
+| # | Decisión |
+|---|----------|
+| D1 | Sistema único integrado — un solo SaaS, no herramientas separadas |
+| D2 | Máximo 3 opciones de cotización por proyecto (Básica/Avanzada/Premium) |
+| D3 | Catálogo aislado en JSON — no en BD, no en código |
+| D4 | Árbol jerárquico de nodos para cableado (self-referencing, no grupos planos) |
+| D5 | Lenguaje de venta high-ticket vía Claude API |
+| D6 | NINGÚN precio en mensajes de WhatsApp — nunca |
+| D7 | Todo el sistema en español mexicano |
+| D8 | PWA — funciona en móvil sin instalar desde App Store |
+| D9 | WhatsApp por Meta Cloud API directa |
+| D10 | Margen 55%: `price = Math.ceil(cost × 1.55)` |
+| D11 | Cotizador interactivo: sistema sugiere, vendedor selecciona |
+| D12 | Categoría de cliente (PYME/residencial/industrial/gobierno) adapta el sort |
+
+**Regla crítica adicional — DVR y TiOC:**
+Si cualquier cámara seleccionada tiene el feature `active_deterrence`, el DVR/XVR elegido DEBE tener `supports_active_deterrence: true`. Si no, el cotizador bloquea con error visible antes de generar la propuesta.
+
+---
+
+## FASES DE IMPLEMENTACIÓN
+
+### FASE 1 — Fundación (prioridad máxima)
+- [ ] Scaffolding Next.js 14 + Supabase + Tailwind + shadcn/ui
+- [ ] Schema PostgreSQL completo (ver §3 del plan principal)
+- [ ] Auth con roles RBAC: `owner`, `manager`, `salesperson`, `crew_lead`, `installer`
+- [ ] RLS en todas las tablas
+- [ ] Carga de catálogo desde JSONs
+- [ ] Layout base del dashboard
+
+### FASE 2 — Captura de campo
+- [ ] App de levantamiento técnico (PWA, offline-first)
+- [ ] Árbol jerárquico de nodos de cableado con UI drag-and-drop
+- [ ] Cálculo automático de metros por segmento (con buffer 10%)
+- [ ] Generación de mensaje WhatsApp post-visita (mismo día)
+- [ ] Funciona sin señal → sincroniza al recuperar conexión
+
+### FASE 3 — Cotizador interactivo (8 pasos)
+- [ ] Paso 1: Categorizar cliente (PYME/residencial/industrial/gobierno)
+- [ ] Paso 2: Importar árbol de cableado del levantamiento
+- [ ] Paso 3: Sort inteligente de cámaras por tier + selección del vendedor
+- [ ] Paso 4: Sort de grabadores + validación TiOC obligatoria
+- [ ] Paso 5: Cable y canalización automáticos desde el árbol
+- [ ] Paso 6: Accesorios y HDD automáticos por días de retención y tier
+- [ ] Paso 7: Vista previa de 3 propuestas (Básica/Avanzada/Premium)
+- [ ] Paso 8: Generar PDF + enviar por WhatsApp API
+- [ ] Lenguaje de venta generado por Claude API (ver taxonomía en §A7 del addendum)
+
+### FASE 4 — Gestión operativa + integraciones
+- [ ] CRM de clientes y proyectos
+- [ ] Gestión de cuadrillas con mapa (Google Maps)
+- [ ] Órdenes de trabajo para instaladores
+- [ ] Panel de integraciones (WhatsApp, Meta Ads)
+- [ ] Meta Ads: sincronización de campañas (token manual, ver §A10 del addendum)
+- [ ] Historial de mensajes WhatsApp por cliente
+
+### FASE 5 — Marketing y automatizaciones
+- [ ] Mapa interactivo de prospectos (zona geográfica)
+- [ ] Secuencias de follow-up automáticas
+- [ ] Dashboard de rendimiento (ventas, conversión, cuadrillas)
+- [ ] Templates WhatsApp para cada trigger (ver tabla §A10.4 del addendum)
+
+---
+
+## REGLAS DE DESARROLLO
+
+1. **TypeScript estricto** — `strict: true` en tsconfig, sin `any`
+2. **Componentes server-first** — Server Components por default, Client Components solo cuando se necesita interactividad
+3. **Mobile-first** — el 80% del uso es desde celular en campo
+4. **Error boundaries** en todos los flujos críticos (cotizador, WhatsApp)
+5. **Loading states** en todas las operaciones async
+6. **Supabase RLS** en cada tabla — nunca exponer datos entre usuarios
+7. **Logs sin datos sensibles** — tokens, teléfonos y nombres de clientes no en logs
+8. **Git flow simple:** `main` (producción) + `dev` (desarrollo) + feature branches
+
+---
+
+## CRITERIOS DE "HECHO" POR FASE
+
+Una fase está completa cuando:
+- Todos los items del checklist funcionan en producción (Vercel + Supabase)
+- No hay errores de TypeScript
+- Funciona en Chrome móvil (iOS y Android)
+- RLS verificado: un usuario con rol `installer` no puede ver datos de otro usuario ni cotizaciones
+- El flujo crítico de la fase fue probado end-to-end por Esdwin
+
+---
+
+## ARQUITECTURA DE DATOS CLAVE
+
+### Árbol de cableado (tabla `visit_cabling_nodes`)
+```sql
+-- Nodo auto-referenciado — permite convergencia de cables
+CREATE TABLE visit_cabling_nodes (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  visit_id UUID REFERENCES visits(id) ON DELETE CASCADE,
+  parent_id UUID REFERENCES visit_cabling_nodes(id), -- NULL = nodo raíz (DVR/NVR)
+  label VARCHAR(200) NOT NULL,          -- "Cámara entrada", "Empalme pasillo norte"
+  node_type VARCHAR(50) NOT NULL,       -- 'camera' | 'junction' | 'recorder'
+  distance_to_parent_m DECIMAL(8,2),   -- metros de cable a su nodo padre
+  conduit_type VARCHAR(50),             -- 'canaleta' | 'conduit_3/4' | 'conduit_1'
+  location_notes TEXT,
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
+```
+
+### Regla de precios
+```typescript
+// ÚNICO lugar donde se calcula precio — no duplicar esta lógica
+export function calculatePrice(costMxn: number, marginOverride?: number): number {
+  const margin = marginOverride ?? 0.55;
+  return Math.ceil(costMxn * (1 + margin));
+}
+```
+
+### Sort del cotizador por categoría cliente
+```typescript
+// Ver CLIENT_CATEGORIES completo en §A6.2 del addendum
+// Puntos clave:
+// - residencial: wizcolor solo en cámaras exterior
+// - industrial: cable blindado FTP por default
+// - gobierno: premium siempre, sin restricción de budget
+```
+
+---
+
+## WHATSAPP — IMPLEMENTACIÓN (resumen ejecutivo)
+
+Ver §A10 del addendum para código completo. Puntos críticos:
+
+- Endpoint: `POST https://graph.facebook.com/v19.0/{PHONE_NUMBER_ID}/messages`
+- Auth: `Bearer {META_WA_ACCESS_TOKEN}`
+- Webhook verificación: `GET /api/webhooks/whatsapp` con `hub.verify_token`
+- Templates: crear y someter 7 templates a aprobación en Meta Business Manager (nombres en §A10.4)
+- Tabla: `whatsapp_messages` con direction inbound/outbound y status tracking
+
+---
+
+## PREGUNTAS FRECUENTES PARA FABLE
+
+**¿Puedo cambiar el stack?**
+No. Next.js + Supabase + Tailwind + shadcn/ui están bloqueados.
+
+**¿Los precios del catálogo incluyen IVA?**
+No. Los precios en JSON son precio de venta sin IVA. El cotizador puede mostrar +IVA al final como línea separada.
+
+**¿Qué hago con `pending-categories.json`?**
+Ignóralo para la implementación inicial. Esdwin agregará esos productos (cercas, videoporteros, control de acceso, alarmas) cuando los tenga listos. El sistema debe poder cargarlos automáticamente cuando aparezcan en `catalog/`.
+
+**¿Qué modelo de Claude uso para el lenguaje de venta?**
+`claude-sonnet-4-6`. Max tokens: 500 por llamada (es solo para describir características, no para párrafos largos).
+
+**¿Cómo sé qué cámara es exterior vs interior para aplicar wizcolor en residencial?**
+El nodo del árbol de cableado tiene un campo `location_type` ('interior' | 'exterior'). Si no hay levantamiento, el cotizador pregunta en el paso 1.
+
+---
+
+## PRIMER MENSAJE QUE LE MANDAS A ESDWIN CUANDO TERMINES FASE 1
+
+> "Fase 1 lista. Puedes acceder en [URL Vercel]. Credenciales de prueba:
+> - Owner: esdwin@sein.mx / [contraseña temporal]
+> - Instalador de prueba: instalador@sein.mx / [contraseña temporal]
+>
+> Lo que funciona: login, dashboard, carga del catálogo (123 productos), estructura de BD completa.
+> Siguiente: Fase 2 — app de levantamiento técnico."
+
+---
+
+*Este prompt maestro se lee junto con: SEIN-SaaS-Plan-Ejecucion.md + SEIN-SaaS-Addendum-v1.1.md + 12 archivos JSON del catálogo.*
